@@ -1,0 +1,25 @@
+### --- Python 开发环境 --- ###
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+### --- 数据处理与大文件 --- ###
+# 忽略 data 文件夹下所有 raw 数据
+data/raw/
+# 忽略所有生成的输出结果
+output/
+# 忽略 Jupyter Notebook 的缓存
+*.ipynb_checkpoints/
+
+### --- 操作系统与编辑器 --- ###
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+### --- 忽略所有日志 --- ###
+*.log

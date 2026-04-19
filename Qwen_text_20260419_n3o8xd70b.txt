@@ -1,0 +1,18 @@
+air-passenger-monthly-analysis/
+├── README.md                 # 项目说明、运行指南、核心结论
+├── requirements.txt          # Python依赖
+├── .gitignore                # 忽略临时文件/大文件
+├── data/
+│   ├── raw/                  # 原始CSV/XLSX（⚠️ 建议不提交或 Git LFS）
+│   └── processed/            # 清洗/对齐后的数据
+├── scripts/
+│   ├── universal_data_validator.py  # 主校验脚本
+│   ├── retail_analysis.py           # 零售专项分析
+│   └── correlation_analysis.py      # 交叉分析
+├── notebooks/                # Jupyter探索性分析（可选）
+├── output/                   # 图表/报告（默认不提交）
+├── docs/
+│   ├── DATA_DICTIONARY.md    # 字段说明、统计口径
+│   └── ISSUES_LOG.md         # 历史问题归档
+└── .github/
+    └── ISSUE_TEMPLATE/       # 问题报告模板（可选）

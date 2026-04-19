@@ -9,7 +9,7 @@ env/
 
 ### --- 数据处理与大文件 --- ###
 # 忽略 data 文件夹下所有 raw 数据
-data/raw/
+data/
 # 忽略所有生成的输出结果
 output/
 # 忽略 Jupyter Notebook 的缓存
